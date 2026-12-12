@@ -1,0 +1,15 @@
+node_modules/
+dist/
+preview-shots/
+.claude/
+
+# Raw Mixamo FBX files (~30 MB) and source photos; the optimized model is public/models/rakesh.glb
+models-src/
+
+# Local env overrides
+.env.local
+.env.*.local
+
+*.log
+.DS_Store
+Thumbs.db
