@@ -396,17 +396,12 @@ function Reveal() {
         className={'reveal' + (flipped ? ' flipped' : '') + (instant ? ' instant' : '')}
         onClick={() => real && setFlipped((f) => !f)}
         aria-label={real ? 'Flip between cartoon and real photo' : 'Portrait'}
+        title={real ? 'Flip photo' : undefined}
         disabled={!real}
       >
         <span className="face front"><img src={import.meta.env.BASE_URL + 'img/avatar-256.webp'} alt="Cartoon portrait of Rakesh" /></span>
         {real && <span className="face back"><img src={REAL_PHOTO} alt="Rakesh Kumar Kokkula" /></span>}
       </button>
-      {real && (
-        <div className="reveal-text">
-          <b>{flipped ? 'This is the real me' : 'And behind the cartoon…'}</b>
-          <small>Tap the photo to flip</small>
-        </div>
-      )}
     </div>
   )
 }
