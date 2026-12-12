@@ -374,7 +374,7 @@ function Card({ u }) {
 
 /* ending reveal: the cartoon portrait flips over to the real photo.
    Uses /img/me.webp when it exists, otherwise stays on the cartoon. */
-const REAL_PHOTO = '/img/me.webp'
+const REAL_PHOTO = import.meta.env.BASE_URL + 'img/me.webp'
 function Reveal() {
   const [real, setReal] = useState(false)
   const [flipped, setFlipped] = useState(false)
@@ -398,7 +398,7 @@ function Reveal() {
         aria-label={real ? 'Flip between cartoon and real photo' : 'Portrait'}
         disabled={!real}
       >
-        <span className="face front"><img src="/img/avatar-256.webp" alt="Cartoon portrait of Rakesh" /></span>
+        <span className="face front"><img src={import.meta.env.BASE_URL + 'img/avatar-256.webp'} alt="Cartoon portrait of Rakesh" /></span>
         {real && <span className="face back"><img src={REAL_PHOTO} alt="Rakesh Kumar Kokkula" /></span>}
       </button>
       {real && (
@@ -416,7 +416,7 @@ function TopBar({ time, setTime, free, setFree, inResume }) {
   return (
     <div className={'hdr ' + time + (inResume ? ' on-resume' : '')}>
         <header className="top glass">
-          <img className="avatar" src="/img/avatar-96.webp" alt="Rakesh Kumar Kokkula" width="34" height="34" />
+          <img className="avatar" src={import.meta.env.BASE_URL + 'img/avatar-96.webp'} alt="Rakesh Kumar Kokkula" width="34" height="34" />
           <b className="name">{PROFILE.name}</b>
           <span className="muted hide-sm">Portfolio</span>
           <div className="spacer" />
@@ -506,7 +506,7 @@ function Loader() {
   if (gone) return null
   return (
     <div className={'loader' + (done ? ' done' : '')}>
-      <img className="avatar big" src="/img/avatar-256.webp" alt="" width="88" height="88" />
+      <img className="avatar big" src={import.meta.env.BASE_URL + 'img/avatar-256.webp'} alt="" width="88" height="88" />
       <div className="bar"><i style={{ width: `${Math.round(progress)}%` }} /></div>
       <small>Building the city… {Math.round(progress)}%</small>
     </div>

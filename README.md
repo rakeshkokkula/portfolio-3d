@@ -2,6 +2,8 @@
 
 **Scroll, and my 3D avatar walks through my career:** into college in 2016, out with a degree in 2019, then through every company I've worked at, ending at my desk typing. Built with React + Three.js, in **one chat with Claude**.
 
+### 👉 [Live site: rakeshkokkula.github.io/portfolio-3d](https://rakeshkokkula.github.io/portfolio-3d/)
+
 <p align="center">
   <img src="docs/college.jpg" alt="The avatar walking into Malla Reddy College, 2016" width="720">
 </p>
@@ -48,6 +50,8 @@ npm run dev
 Open the link it prints (usually **http://localhost:5173**) and scroll. 🚶‍♂️
 
 To build a production version, run `npm run build`. The output goes to `dist/`, and you can host it free on Vercel, Netlify or GitHub Pages. Before you deploy, put your live address in `.env` (`VITE_SITE_URL=https://...`) so link previews show the right image.
+
+**GitHub Pages:** this repo deploys itself. Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site for `/<repo-name>/` and publishes it. On a fork, turn it on in **Settings → Pages → Source: GitHub Actions**.
 
 ---
 

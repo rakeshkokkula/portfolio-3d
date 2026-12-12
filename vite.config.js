@@ -39,6 +39,8 @@ function saveModel() {
 }
 
 export default defineConfig({
+  // GitHub Pages serves the site from /portfolio-3d/; the deploy workflow sets BASE_PATH
+  base: process.env.BASE_PATH || '/',
   plugins: [react(), saveModel()],
   build: { rollupOptions: { input: { main: 'index.html' } } },
 })

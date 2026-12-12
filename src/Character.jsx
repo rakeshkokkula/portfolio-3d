@@ -7,7 +7,7 @@ import { clone as cloneSkinned } from 'three/examples/jsm/utils/SkeletonUtils.js
 /* Rakesh's Mixamo character, with the walk and idle clips.
    Poses from the story map to clips; missing clips fall back to idle. */
 // one compressed file: character + walk/idle/typing clips (built by convert.html + npm run models)
-const MODEL = '/models/rakesh.glb'
+const MODEL = import.meta.env.BASE_URL + 'models/rakesh.glb'
 useGLTF.preload(MODEL)
 const POSE_CLIP = { walk: 'walk', 'grad-walk': 'walk', idle: 'idle', point: 'wave', wave: 'wave', grad: 'wave', typing: 'typing' }
 const HEIGHT = 1.78 // metres

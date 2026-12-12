@@ -9,7 +9,7 @@ export default function Resume() {
       <div className="resume-in">
         <header className="r-head">
           <img
-            src="/img/me.webp"
+            src={import.meta.env.BASE_URL + 'img/me.webp'}
             alt={PROFILE.name}
             width="88"
             height="88"
@@ -18,7 +18,7 @@ export default function Resume() {
             onError={(e) => {
               // no real photo yet: use the cartoon portrait
               e.currentTarget.onerror = null
-              e.currentTarget.src = '/img/avatar-256.webp'
+              e.currentTarget.src = import.meta.env.BASE_URL + 'img/avatar-256.webp'
             }}
           />
           <div>
